@@ -1,0 +1,21 @@
+{
+ "checked": "2026-12-28",
+ "falseMatches": [
+  { "package": "@brave/brave-search-mcp-server", "sign": "commands", "why": "только в тестах, которые попали в пакет" },
+  { "package": "@brave/brave-search-mcp-server", "sign": "files", "why": "только в тестах, которые попали в пакет" },
+  { "package": "mcp-windbg", "sign": "files", "why": "только в тестах, которые попали в пакет" },
+  { "package": "mcp-windbg", "sign": "network", "why": "только в тестах, которые попали в пакет" },
+  { "package": "@butterbase/mcp", "sign": "files", "why": "пример кода внутри текста документации" },
+  { "package": "mcp-clickhouse", "sign": "network", "why": "пример кода внутри подсказки для модели" }
+ ],
+ "marksOnlyInSdk": [
+  { "package": "@babylonjs/gui-mcp-server", "why": "пометки есть только в схеме протокола из встроенного SDK, у инструментов их нет" },
+  { "package": "@rsdoctor/mcp-server", "why": "пометки есть только в схеме протокола из встроенного SDK, у инструментов их нет" }
+ ],
+ "computedDestructive": [
+  { "package": "@open-pencil/mcp", "how": "destructiveHint: effect === \"write\"" },
+  { "package": "opentakeoff-mcp", "how": "destructiveHint: t.kind === \"write\"" },
+  { "package": "@buoy-gg/mcp", "how": "destructiveHint:t===\"lossy\"||t===\"lossy-repeat\"" },
+  { "package": "@alisaitteke/photoshop-mcp", "how": "функция ann(readOnlyHint, destructiveHint, …), опасные инструменты вызывают её с true" }
+ ]
+}
